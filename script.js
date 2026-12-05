@@ -171,7 +171,7 @@ function initContactForm() {
     // and point the visitor to the direct email address instead of
     // pretending the message was sent.
     showFormNote(
-      'This form is not yet connected to an email service. Please reach out directly at hello@muqadaszahoor.com — or see the code comments in script.js to connect Formspree or a custom backend.',
+      'This form is not yet connected to an email service. Please reach out directly at muqadas.freelance@gmail.com — or see the code comments in script.js to connect Formspree or a custom backend.',
       false
     );
   });
