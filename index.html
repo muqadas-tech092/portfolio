@@ -445,8 +445,13 @@
           </p>
         </div>
 
-        <form class="contact-form" id="contactForm" novalidate>
+        <form class="contact-form" id="contactForm" novalidate action="https://formspree.io/f/mqpbkejp" method="POST">
           <p class="form-note" id="formNote" role="status" aria-live="polite" hidden></p>
+
+          <div style="position:absolute;left:-9999px;" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input type="text" id="website" name="_gotcha" tabindex="-1" autocomplete="off">
+          </div>
 
           <div class="form-row">
             <label for="name">Name</label>

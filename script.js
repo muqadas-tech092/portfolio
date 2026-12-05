@@ -165,15 +165,35 @@ function initContactForm() {
       return;
     }
 
-    // No submission backend is connected yet — see the comment block
-    // above this function for how to wire one up (Formspree or a
-    // custom endpoint). For now, we simply confirm validation passed
-    // and point the visitor to the direct email address instead of
-    // pretending the message was sent.
-    showFormNote(
-      'This form is not yet connected to an email service. Please reach out directly at muqadas.freelance@gmail.com — or see the code comments in script.js to connect Formspree or a custom backend.',
-      false
-    );
+    // Send the message through Formspree
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const originalLabel = submitBtn.textContent;
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending…';
+
+    fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { Accept: 'application/json' },
+    })
+      .then((response) => {
+        if (response.ok) {
+          form.reset();
+          showFormNote('Thank you! Your message has been sent. I will reply as soon as I can.', true);
+        } else {
+          throw new Error('Request failed');
+        }
+      })
+      .catch(() => {
+        showFormNote(
+          'Sorry, the message could not be sent. Please email me directly at muqadas.freelance@gmail.com.',
+          false
+        );
+      })
+      .finally(() => {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalLabel;
+      });
   });
 
   function showFormNote(text, success) {
