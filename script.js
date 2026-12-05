@@ -57,36 +57,7 @@ function initFooterYear() {
 }
 
 /* ---------------------------------------------------------
-   Contact form validation
-   NOTE: This form performs CLIENT-SIDE VALIDATION ONLY.
-   It does not currently send data anywhere, because no
-   backend or form-submission service is connected yet.
-
-   To make this form actually send messages, pick ONE option:
-
-   OPTION A — Formspree (easiest, no backend code needed)
-     1. Create a free account at https://formspree.io
-     2. Create a new form and copy the endpoint URL it gives you
-        (looks like https://formspree.io/f/xxxxxxxx)
-     3. In index.html, change:
-          <form class="contact-form" id="contactForm" novalidate>
-        to:
-          <form class="contact-form" id="contactForm" novalidate
-                action="https://formspree.io/f/xxxxxxxx" method="POST">
-     4. Delete or simplify the submit handler below so the form
-        submits normally (remove the e.preventDefault() call),
-        or keep validation and then call form.submit() /
-        use fetch() to POST to that same endpoint.
-
-   OPTION B — Your own backend endpoint
-     1. Build a small server route (Node/Express, PHP, etc.)
-        that accepts POST requests with name/email/subject/message
-        and sends you an email (e.g. via Nodemailer or an email API).
-     2. Replace the fetch URL in submitForm() below with your
-        endpoint, e.g. fetch('/api/contact', { method: 'POST', ... })
-
-   Until one of these is wired up, the form below only validates
-   input and shows a message asking the visitor to email directly.
+   Contact form: validation, then submit through Formspree
    --------------------------------------------------------- */
 function initContactForm() {
   const form = document.getElementById('contactForm');
