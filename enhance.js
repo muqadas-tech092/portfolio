@@ -37,7 +37,16 @@
     setTimeout(function () { card.hidden = true; }, 500);
     try { sessionStorage.setItem('helloDismissed', '1'); } catch (e) {}
   };
-  setTimeout(function () { card.hidden = false; requestAnimationFrame(function () { card.classList.add('show'); }); }, 3500);
+  /* show once the visitor has scrolled past the hero (so it never covers the hero buttons/carousel), or after 25s */
+  var shown = false;
+  var reveal = function () {
+    if (shown) return; shown = true;
+    window.removeEventListener('scroll', onScroll);
+    card.hidden = false; requestAnimationFrame(function () { card.classList.add('show'); });
+  };
+  var onScroll = function () { if (window.scrollY > window.innerHeight * 0.8) setTimeout(reveal, 600); };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  setTimeout(reveal, 25000);
   card.querySelector('.hello__close').addEventListener('click', hide);
   card.querySelector('.hello__link').addEventListener('click', hide);
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !card.hidden) hide(); });
