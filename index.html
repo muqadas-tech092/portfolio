@@ -25,6 +25,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="enhance.css?v=2">
+  <link rel="stylesheet" href="redesign.css?v=4">
 </head>
 <body>
 
@@ -45,9 +48,9 @@
       <div class="nav-menu" id="primaryMenu">
         <ul class="nav-links">
           <li><a href="#top" class="nav-link">Home</a></li>
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#services" class="nav-link">Services</a></li>
           <li><a href="#work" class="nav-link">My Work</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
         <a href="#contact" class="btn btn--accent nav-cta">Let's Talk</a>
@@ -118,15 +121,285 @@
         </div>
       </div>
 
+      <div class="hero__stats" aria-label="At a glance">
+        <div class="stat"><strong data-count="projects">0</strong><span>Projects built</span></div>
+        <div class="stat"><strong data-count="services">0</strong><span>Core services</span></div>
+        <div class="stat"><strong data-count="skills">0</strong><span>Skills listed</span></div>
+        <div class="stat"><strong data-count-fixed="2">0</strong><span>Languages in app UIs</span></div>
+      </div>
+
       <div class="ticker" aria-label="Skills: Off-Page SEO, Link Building, Guest Posting, WordPress, WooCommerce, Elementor, HTML, CSS, JavaScript">
         <div class="ticker__track" aria-hidden="true"><ul><li>Off-Page SEO</li><li>Link Building</li><li>Guest Posting</li><li>WordPress</li><li>WooCommerce</li><li>Elementor</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><ul><li>Off-Page SEO</li><li>Link Building</li><li>Guest Posting</li><li>WordPress</li><li>WooCommerce</li><li>Elementor</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
       </div>
     </section>
 
-    <!-- ============ SECTION 03 — ABOUT ============ -->
+    <!-- ============ SECTION 02 — SELECTED WORK ============ -->
+    <section class="work" id="work">
+      <div class="section-head">
+        <span class="section-head__num">01</span>
+        <h2 class="section-head__title">Selected Work.</h2>
+      </div>
+
+      <div class="project-list">
+
+        <article class="project" id="project-clientpilot" data-index="1" data-link="https://clientpilot-zahoor.netlify.app/">
+          <div class="project__media">
+            <div class="browser">
+              <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">clientpilot-zahoor.netlify.app</span></div>
+              <a class="browser__shot" href="https://clientpilot-zahoor.netlify.app/" target="_blank" rel="noopener" aria-label="Open ClientPilot live preview">
+                <img src="assets/projects/clientpilot.jpg" alt="ClientPilot dashboard screenshot" width="1280" height="800" loading="lazy">
+              </a>
+            </div>
+          </div>
+          <div class="project__body">
+            <p class="project__num"><strong>01</strong> / 07</p>
+            <span class="work-card__category">AI Agent &amp; LLM Developer</span>
+            <h3 class="project__title">ClientPilot</h3>
+            <p class="project__desc">A relationship-first, browser-based CRM for LinkedIn client acquisition — every message is reviewed and sent manually, with all data stored locally rather than scraped or automated.</p>
+            <h4 class="project__label">Key features</h4>
+            <ul class="tag-list tag-list--small">
+                <li>CRM</li>
+                <li>LinkedIn Outreach</li>
+                <li>Client-Side Storage</li>
+                <li>AI-Assisted Build</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://clientpilot-zahoor.netlify.app/" class="btn btn--accent" target="_blank" rel="noopener">View Live Project <span aria-hidden="true">&#8599;</span></a>
+              <button type="button" class="btn btn--outline project__more" data-open="0">Project Details</button>
+            </div>
+          </div>
+        </article>
+        <article class="project" id="project-outreachpilot" data-index="2" data-link="https://outreachpilot-zahoor.netlify.app/">
+          <div class="project__media">
+            <div class="browser">
+              <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">outreachpilot-zahoor.netlify.app</span></div>
+              <a class="browser__shot" href="https://outreachpilot-zahoor.netlify.app/" target="_blank" rel="noopener" aria-label="Open OutreachPilot live preview">
+                <img src="assets/projects/outreachpilot.jpg" alt="OutreachPilot screenshot" width="1280" height="800" loading="lazy">
+              </a>
+            </div>
+          </div>
+          <div class="project__body">
+            <p class="project__num"><strong>02</strong> / 07</p>
+            <span class="work-card__category">AI Agent &amp; LLM Developer</span>
+            <h3 class="project__title">OutreachPilot</h3>
+            <p class="project__desc">A browser-based guest-post outreach planner that scores prospects from a CSV list, drafts personalized outreach emails, and builds a follow-up schedule — all client-side.</p>
+            <h4 class="project__label">Key features</h4>
+            <ul class="tag-list tag-list--small">
+                <li>Outreach Automation</li>
+                <li>Email Drafting</li>
+                <li>CSV Scoring</li>
+                <li>AI-Assisted Build</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://outreachpilot-zahoor.netlify.app/" class="btn btn--accent" target="_blank" rel="noopener">View Live Project <span aria-hidden="true">&#8599;</span></a>
+              <button type="button" class="btn btn--outline project__more" data-open="1">Project Details</button>
+            </div>
+          </div>
+        </article>
+        <article class="project" id="project-mzg-connect" data-index="3" data-link="https://mzg-connect.vercel.app/">
+          <div class="project__media">
+            <div class="browser">
+              <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">mzg-connect.vercel.app</span></div>
+              <a class="browser__shot" href="https://mzg-connect.vercel.app/" target="_blank" rel="noopener" aria-label="Open MZG Connect live preview">
+                <img src="assets/projects/mzg-connect.jpg" alt="MZG Connect homepage screenshot" width="1280" height="800" loading="lazy">
+              </a>
+            </div>
+          </div>
+          <div class="project__body">
+            <p class="project__num"><strong>03</strong> / 07</p>
+            <span class="work-card__category">Full-Stack / Next.js</span>
+            <h3 class="project__title">MZG Connect</h3>
+            <p class="project__desc">A local business directory for Muzaffargarh — shop profiles, category browsing, embedded map directions, and one-tap WhatsApp contact, with a free self-listing flow for owners.</p>
+            <h4 class="project__label">Key features</h4>
+            <ul class="tag-list tag-list--small">
+                <li>Next.js</li>
+                <li>Directory</li>
+                <li>Maps Integration</li>
+                <li>WhatsApp Contact</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://mzg-connect.vercel.app/" class="btn btn--accent" target="_blank" rel="noopener">View Live Project <span aria-hidden="true">&#8599;</span></a>
+              <button type="button" class="btn btn--outline project__more" data-open="2">Project Details</button>
+            </div>
+          </div>
+        </article>
+        <article class="project" id="project-clinic-management-lite" data-index="4" data-link="https://muqadas-tech092.github.io/clinic-management-lite/">
+          <div class="project__media">
+            <div class="browser">
+              <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">muqadas-tech092.github.io/clinic-management-lite</span></div>
+              <a class="browser__shot" href="https://muqadas-tech092.github.io/clinic-management-lite/" target="_blank" rel="noopener" aria-label="Open Clinic Management Lite live preview">
+                <img src="assets/projects/clinic-management-lite.jpg" alt="Clinic Management Lite dashboard screenshot" width="1280" height="800" loading="lazy">
+              </a>
+            </div>
+          </div>
+          <div class="project__body">
+            <p class="project__num"><strong>04</strong> / 07</p>
+            <span class="work-card__category">Healthcare Web App</span>
+            <h3 class="project__title">Clinic Management Lite</h3>
+            <p class="project__desc">A bilingual (English/Urdu), fully client-side clinic management tool covering appointments, a token queue, consultations, prescriptions, billing, and inventory.</p>
+            <h4 class="project__label">Key features</h4>
+            <ul class="tag-list tag-list--small">
+                <li>Healthcare</li>
+                <li>Client-Side</li>
+                <li>Bilingual UI</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://muqadas-tech092.github.io/clinic-management-lite/" class="btn btn--accent" target="_blank" rel="noopener">View Live Project <span aria-hidden="true">&#8599;</span></a>
+              <button type="button" class="btn btn--outline project__more" data-open="3">Project Details</button>
+            </div>
+          </div>
+        </article>
+        <article class="project" id="project-smart-dukaan-manager" data-index="5" data-link="https://muqadas-tech092.github.io/Smart-Dukan-Mnager/">
+          <div class="project__media">
+            <div class="browser">
+              <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">muqadas-tech092.github.io/Smart-Dukan-Mnager</span></div>
+              <a class="browser__shot" href="https://muqadas-tech092.github.io/Smart-Dukan-Mnager/" target="_blank" rel="noopener" aria-label="Open Smart Dukaan Manager live preview">
+                <img src="assets/projects/smart-dukaan-manager.jpg" alt="Smart Dukaan Manager dashboard screenshot" width="1280" height="800" loading="lazy">
+              </a>
+            </div>
+          </div>
+          <div class="project__body">
+            <p class="project__num"><strong>05</strong> / 07</p>
+            <span class="work-card__category">Business Web App</span>
+            <h3 class="project__title">Smart Dukaan Manager</h3>
+            <p class="project__desc">A bilingual point-of-sale and inventory manager for retail shops — covering digital khata, expense tracking, and reports for everyday shop owners.</p>
+            <h4 class="project__label">Key features</h4>
+            <ul class="tag-list tag-list--small">
+                <li>POS</li>
+                <li>Inventory</li>
+                <li>Bilingual UI</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://muqadas-tech092.github.io/Smart-Dukan-Mnager/" class="btn btn--accent" target="_blank" rel="noopener">View Live Project <span aria-hidden="true">&#8599;</span></a>
+              <button type="button" class="btn btn--outline project__more" data-open="4">Project Details</button>
+            </div>
+          </div>
+        </article>
+        <article class="project" id="project-maison-valliere" data-index="6" data-link="https://vermillion-pastelito.netlify.app/">
+          <div class="project__media">
+            <div class="browser">
+              <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">vermillion-pastelito.netlify.app</span></div>
+              <a class="browser__shot" href="https://vermillion-pastelito.netlify.app/" target="_blank" rel="noopener" aria-label="Open Maison Vallière live preview">
+                <img src="assets/projects/maison-valliere.jpg" alt="Maison Vallière homepage screenshot" width="1280" height="800" loading="lazy">
+              </a>
+            </div>
+          </div>
+          <div class="project__body">
+            <p class="project__num"><strong>06</strong> / 07</p>
+            <span class="work-card__category">Front-End Development</span>
+            <h3 class="project__title">Maison Valli&egrave;re</h3>
+            <p class="project__desc">A concept landing page for a luxury haute-couture fashion house — built to showcase bespoke collections and a private styling offer.</p>
+            <h4 class="project__label">Key features</h4>
+            <ul class="tag-list tag-list--small">
+                <li>Landing Page</li>
+                <li>Brand Design</li>
+                <li>HTML/CSS</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://vermillion-pastelito.netlify.app/" class="btn btn--accent" target="_blank" rel="noopener">View Live Project <span aria-hidden="true">&#8599;</span></a>
+              <button type="button" class="btn btn--outline project__more" data-open="5">Project Details</button>
+            </div>
+          </div>
+        </article>
+        <article class="project" id="project-invoice-checker" data-index="7" data-link="https://invoicecheck-zahoor.netlify.app/">
+          <div class="project__media">
+            <div class="browser">
+              <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span class="browser__url">invoicecheck-zahoor.netlify.app</span></div>
+              <a class="browser__shot" href="https://invoicecheck-zahoor.netlify.app/" target="_blank" rel="noopener" aria-label="Open Invoice Checker live preview">
+                <img src="assets/projects/invoice-checker.jpg" alt="Invoice Checker screenshot" width="1280" height="800" loading="lazy">
+              </a>
+            </div>
+          </div>
+          <div class="project__body">
+            <p class="project__num"><strong>07</strong> / 07</p>
+            <span class="work-card__category">Finance Web App</span>
+            <h3 class="project__title">Invoice Checker</h3>
+            <p class="project__desc">A browser-based invoice checker that reads PDF and text invoices, checks the arithmetic, and flags duplicates &mdash; files are never uploaded.</p>
+            <h4 class="project__label">Key features</h4>
+            <ul class="tag-list tag-list--small">
+                <li>Invoice Validation</li>
+                <li>Duplicate Detection</li>
+                <li>PDF Reading</li>
+                <li>AI-Assisted Build</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://invoicecheck-zahoor.netlify.app/" class="btn btn--accent" target="_blank" rel="noopener">View Live Project <span aria-hidden="true">&#8599;</span></a>
+              <button type="button" class="btn btn--outline project__more" data-open="6">Project Details</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ SECTION 03 — SERVICES ============ -->
+    <section class="services" id="services">
+      <div class="section-head section-head--on-dark">
+        <span class="section-head__num">02</span>
+        <h2 class="section-head__title">What I Can Help You With.</h2>
+      </div>
+
+      <div class="service-list">
+        <article class="service-row service-card">
+          <span class="service-row__index">01</span>
+          <div class="service-row__body">
+            <h3 class="service-row__title">Off-Page SEO &amp; Link Building</h3>
+            <p class="service-row__desc">
+              Helping websites strengthen their online presence through off-page SEO
+              and strategic link-building activities.
+            </p>
+            <ul class="tag-list">
+              <li>Link Building</li>
+              <li>Guest Posting</li>
+              <li>Link Insertions</li>
+              <li>Website Outreach</li>
+              <li>Backlink Research</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-row service-card">
+          <span class="service-row__index">02</span>
+          <div class="service-row__body">
+            <h3 class="service-row__title">WordPress &amp; WooCommerce</h3>
+            <p class="service-row__desc">
+              Creating and managing professional websites and e-commerce experiences
+              using WordPress.
+            </p>
+            <ul class="tag-list">
+              <li>WordPress Website Development</li>
+              <li>WooCommerce Setup</li>
+              <li>Product Listing</li>
+              <li>Elementor Customization</li>
+              <li>Website Management</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-row service-card">
+          <span class="service-row__index">03</span>
+          <div class="service-row__body">
+            <h3 class="service-row__title">Front-End Development</h3>
+            <p class="service-row__desc">
+              Building clean, responsive and user-friendly website interfaces using
+              modern front-end technologies.
+            </p>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Responsive Layouts</li>
+              <li>Website Customization</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 04 — ABOUT ============ -->
     <section class="about" id="about">
       <div class="section-head">
-        <span class="section-head__num">02</span>
+        <span class="section-head__num">03</span>
         <h2 class="section-head__title">A Little About Me.</h2>
       </div>
 
@@ -167,237 +440,10 @@
       </div>
     </section>
 
-    <!-- ============ SECTION 04 — SERVICES ============ -->
-    <section class="services" id="services">
-      <div class="section-head section-head--on-dark">
-        <span class="section-head__num">03</span>
-        <h2 class="section-head__title">What I Can Help You With.</h2>
-      </div>
-
-      <div class="service-list">
-        <article class="service-row">
-          <span class="service-row__index">01</span>
-          <div class="service-row__body">
-            <h3 class="service-row__title">Off-Page SEO &amp; Link Building</h3>
-            <p class="service-row__desc">
-              Helping websites strengthen their online presence through off-page SEO
-              and strategic link-building activities.
-            </p>
-            <ul class="tag-list">
-              <li>Link Building</li>
-              <li>Guest Posting</li>
-              <li>Link Insertions</li>
-              <li>Website Outreach</li>
-              <li>Backlink Research</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="service-row">
-          <span class="service-row__index">02</span>
-          <div class="service-row__body">
-            <h3 class="service-row__title">WordPress &amp; WooCommerce</h3>
-            <p class="service-row__desc">
-              Creating and managing professional websites and e-commerce experiences
-              using WordPress.
-            </p>
-            <ul class="tag-list">
-              <li>WordPress Website Development</li>
-              <li>WooCommerce Setup</li>
-              <li>Product Listing</li>
-              <li>Elementor Customization</li>
-              <li>Website Management</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="service-row">
-          <span class="service-row__index">03</span>
-          <div class="service-row__body">
-            <h3 class="service-row__title">Front-End Development</h3>
-            <p class="service-row__desc">
-              Building clean, responsive and user-friendly website interfaces using
-              modern front-end technologies.
-            </p>
-            <ul class="tag-list">
-              <li>HTML5</li>
-              <li>CSS3</li>
-              <li>JavaScript</li>
-              <li>Responsive Layouts</li>
-              <li>Website Customization</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ============ SECTION 05 — WORK / PORTFOLIO ============ -->
-    <section class="work" id="work">
-      <div class="section-head">
-        <span class="section-head__num">04</span>
-        <h2 class="section-head__title">Selected Work.</h2>
-      </div>
-
-      <div class="work-grid">
-
-        <article class="work-card">
-          <div class="work-card__media">
-            <img src="assets/projects/clientpilot.jpg" alt="ClientPilot dashboard screenshot" width="1280" height="800" loading="lazy">
-          </div>
-          <div class="work-card__body">
-            <div class="work-card__meta">
-              <span class="work-card__category">AI Agent &amp; LLM Developer</span>
-              <h3 class="work-card__title">ClientPilot</h3>
-            </div>
-            <p class="work-card__desc">A relationship-first, browser-based CRM for LinkedIn client acquisition — every message is reviewed and sent manually, with all data stored locally rather than scraped or automated.</p>
-            <ul class="tag-list tag-list--small">
-              <li>CRM</li>
-              <li>LinkedIn Outreach</li>
-              <li>Client-Side Storage</li>
-              <li>AI-Assisted Build</li>
-            </ul>
-            <div class="work-card__links">
-              <a href="https://clientpilot-zahoor.netlify.app/" class="btn btn--ghost" target="_blank" rel="noopener">Live Preview</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-card__media">
-            <img src="assets/projects/outreachpilot.jpg" alt="OutreachPilot screenshot" width="1280" height="800" loading="lazy">
-          </div>
-          <div class="work-card__body">
-            <div class="work-card__meta">
-              <span class="work-card__category">AI Agent &amp; LLM Developer</span>
-              <h3 class="work-card__title">OutreachPilot</h3>
-            </div>
-            <p class="work-card__desc">A browser-based guest-post outreach planner that scores prospects from a CSV list, drafts personalized outreach emails, and builds a follow-up schedule — all client-side.</p>
-            <ul class="tag-list tag-list--small">
-              <li>Outreach Automation</li>
-              <li>Email Drafting</li>
-              <li>CSV Scoring</li>
-              <li>AI-Assisted Build</li>
-            </ul>
-            <div class="work-card__links">
-              <a href="https://outreachpilot-zahoor.netlify.app/" class="btn btn--ghost" target="_blank" rel="noopener">Live Preview</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-card__media">
-            <img src="assets/projects/mzg-connect.jpg" alt="MZG Connect homepage screenshot" width="1280" height="800" loading="lazy">
-          </div>
-          <div class="work-card__body">
-            <div class="work-card__meta">
-              <span class="work-card__category">Full-Stack / Next.js</span>
-              <h3 class="work-card__title">MZG Connect</h3>
-            </div>
-            <p class="work-card__desc">A local business directory for Muzaffargarh — shop profiles, category browsing, embedded map directions, and one-tap WhatsApp contact, with a free self-listing flow for owners.</p>
-            <ul class="tag-list tag-list--small">
-              <li>Next.js</li>
-              <li>Directory</li>
-              <li>Maps Integration</li>
-              <li>WhatsApp Contact</li>
-            </ul>
-            <div class="work-card__links">
-              <a href="https://mzg-connect.vercel.app/" class="btn btn--ghost" target="_blank" rel="noopener">Live Preview</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-card__media">
-            <img src="assets/projects/clinic-management-lite.jpg" alt="Clinic Management Lite dashboard screenshot" width="1280" height="800" loading="lazy">
-          </div>
-          <div class="work-card__body">
-            <div class="work-card__meta">
-              <span class="work-card__category">Healthcare Web App</span>
-              <h3 class="work-card__title">Clinic Management Lite</h3>
-            </div>
-            <p class="work-card__desc">A bilingual (English/Urdu), fully client-side clinic management tool covering appointments, a token queue, consultations, prescriptions, billing, and inventory.</p>
-            <ul class="tag-list tag-list--small">
-              <li>Healthcare</li>
-              <li>Client-Side</li>
-              <li>Bilingual UI</li>
-            </ul>
-            <div class="work-card__links">
-              <a href="https://muqadas-tech092.github.io/clinic-management-lite/" class="btn btn--ghost" target="_blank" rel="noopener">Live Preview</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-card__media">
-            <img src="assets/projects/smart-dukaan-manager.jpg" alt="Smart Dukaan Manager dashboard screenshot" width="1280" height="800" loading="lazy">
-          </div>
-          <div class="work-card__body">
-            <div class="work-card__meta">
-              <span class="work-card__category">Business Web App</span>
-              <h3 class="work-card__title">Smart Dukaan Manager</h3>
-            </div>
-            <p class="work-card__desc">A bilingual point-of-sale and inventory manager for retail shops — covering digital khata, expense tracking, and reports for everyday shop owners.</p>
-            <ul class="tag-list tag-list--small">
-              <li>POS</li>
-              <li>Inventory</li>
-              <li>Bilingual UI</li>
-            </ul>
-            <div class="work-card__links">
-              <a href="https://muqadas-tech092.github.io/Smart-Dukan-Mnager/" class="btn btn--ghost" target="_blank" rel="noopener">Live Preview</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-card__media">
-            <img src="assets/projects/maison-valliere.jpg" alt="Maison Vallière homepage screenshot" width="1280" height="800" loading="lazy">
-          </div>
-          <div class="work-card__body">
-            <div class="work-card__meta">
-              <span class="work-card__category">Front-End Development</span>
-              <h3 class="work-card__title">Maison Valli&egrave;re</h3>
-            </div>
-            <p class="work-card__desc">A concept landing page for a luxury haute-couture fashion house — built to showcase bespoke collections and a private styling offer.</p>
-            <ul class="tag-list tag-list--small">
-              <li>Landing Page</li>
-              <li>Brand Design</li>
-              <li>HTML/CSS</li>
-            </ul>
-            <div class="work-card__links">
-              <a href="https://vermillion-pastelito.netlify.app/" class="btn btn--ghost" target="_blank" rel="noopener">Live Preview</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="work-card">
-          <div class="work-card__media">
-            <img src="assets/projects/invoice-checker.jpg" alt="Invoice Checker screenshot" width="1280" height="800" loading="lazy">
-          </div>
-          <div class="work-card__body">
-            <div class="work-card__meta">
-              <span class="work-card__category">Finance Web App</span>
-              <h3 class="work-card__title">Invoice Checker</h3>
-            </div>
-            <p class="work-card__desc">A browser-based invoice checker that reads PDF and text invoices, checks the arithmetic, and flags duplicates &mdash; files are never uploaded.</p>
-            <ul class="tag-list tag-list--small">
-              <li>Invoice Validation</li>
-              <li>Duplicate Detection</li>
-              <li>PDF Reading</li>
-              <li>AI-Assisted Build</li>
-            </ul>
-            <div class="work-card__links">
-              <a href="https://invoicecheck-zahoor.netlify.app/" class="btn btn--ghost" target="_blank" rel="noopener">Live Preview</a>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
     <!-- ============ SECTION 06 — SKILLS ============ -->
     <section class="skills" id="skills">
       <div class="section-head">
-        <span class="section-head__num">05</span>
+        <span class="section-head__num">04</span>
         <h2 class="section-head__title">My Skills.</h2>
       </div>
 
@@ -437,7 +483,7 @@
     <section class="contact" id="contact">
       <div class="contact__grid">
         <div class="contact__intro">
-          <span class="section-head__num section-head__num--light">06</span>
+          <span class="section-head__num section-head__num--light">05</span>
           <h2 class="contact__title">Have a Project in Mind?</h2>
           <p class="contact__desc">
             Let's discuss your project and explore how I can help you build a
@@ -498,9 +544,9 @@
 
       <nav class="footer__nav" aria-label="Footer navigation">
         <a href="#top">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
         <a href="#work">My Work</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
 
@@ -519,5 +565,6 @@
   </footer>
 
   <script src="script.js"></script>
+<script src="enhance.js?v=2" defer></script>
 </body>
 </html>
